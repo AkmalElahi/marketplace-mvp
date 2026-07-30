@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Secrets. .env holds the Supabase secret key, which bypasses RLS.
+.env
+.env.test
+.env.local
+
+.DS_Store
+*.log
